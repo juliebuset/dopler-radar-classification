@@ -68,13 +68,6 @@ The dataset contains radar matrices labeled into three categories:
 
 ---
 
-## Visual Preview
-
-![Sample Radar Image](https://via.placeholder.com/300x150.png?text=Radar+Sample)  
-*Example of a normalized radar Doppler matrix.*
-
----
-
 ## Future Improvements
 - **Deeper CNN / Transfer Learning:** Improve feature extraction.
 - **Data augmentation:** Noise, shifts, frequency transforms.
@@ -87,7 +80,7 @@ The dataset contains radar matrices labeled into three categories:
 
 1. Clone the repo:  
 ```bash
-git clone <repo_url>
+git clone <https://github.com/juliebuset/dopler-radar-classification.git>
 ```
 
 2. Run the notebook **`doppler_radar_cnn.ipynb`** to:
